@@ -1,6 +1,5 @@
 # F87 Studio — AULA F87 PRO 原生 Rust 控制中心
 
-[![CI](https://github.com/sofreVe/f87-studio/actions/workflows/ci.yml/badge.svg)](https://github.com/sofreVe/f87-studio/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![Latest release](https://img.shields.io/github/v/release/sofreVe/f87-studio)](https://github.com/sofreVe/f87-studio/releases/latest)
 
