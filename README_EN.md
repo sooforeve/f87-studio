@@ -2,8 +2,9 @@
 
 [简体中文](README.md) | English
 
+[![CI](https://github.com/sooforeve/f87-studio/actions/workflows/ci.yml/badge.svg)](https://github.com/sooforeve/f87-studio/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
-[![Latest release](https://img.shields.io/github/v/release/sofreVe/f87-studio)](https://github.com/sofreVe/f87-studio/releases/latest)
+[![Latest release](https://img.shields.io/github/v/release/sooforeve/f87-studio)](https://github.com/sooforeve/f87-studio/releases/latest)
 
 An unofficial, open-source control center for the AULA F87 PRO keyboard, written in Rust with egui. It ships as a single portable executable and talks to the keyboard directly over Win32 HID — no vendor driver or background service required.
 
@@ -24,7 +25,7 @@ An unofficial, open-source control center for the AULA F87 PRO keyboard, written
 
 ## Download and usage
 
-Download `F87-Studio-*-windows-x64.exe` from [Releases](https://github.com/sofreVe/f87-studio/releases/latest) and double-click to run.
+Download `F87-Studio-*-windows-x64.exe` from [Releases](https://github.com/sooforeve/f87-studio/releases/latest) and double-click to run.
 
 - Requires Windows 10 / 11 x64. The executable is unsigned, so SmartScreen may show a warning on first launch.
 - Quit the official driver software before using F87 Studio to avoid competing for the keyboard.
@@ -36,7 +37,7 @@ Download `F87-Studio-*-windows-x64.exe` from [Releases](https://github.com/sofre
 You need Rust stable (MSVC toolchain) and Visual Studio Build Tools with the Windows SDK.
 
 ```powershell
-git clone https://github.com/sofreVe/f87-studio.git
+git clone https://github.com/sooforeve/f87-studio.git
 cd f87-studio
 cargo build --release
 .\target\release\f87-studio.exe
