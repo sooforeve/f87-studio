@@ -2,9 +2,9 @@
 
 简体中文 | [English](README_EN.md)
 
-[![CI](https://github.com/sooforeve/f87-studio/actions/workflows/ci.yml/badge.svg)](https://github.com/sooforeve/f87-studio/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
-[![Latest release](https://img.shields.io/github/v/release/sooforeve/f87-studio)](https://github.com/sooforeve/f87-studio/releases/latest)
+
+仓库地址：[GitHub](https://github.com/sooforeve/f87-studio) ｜ [Gitee](https://gitee.com/soforeve/f87-studio)
 
 AULA F87 PRO 的非官方开源控制中心，使用 Rust + egui 编写。单文件、免安装，通过 Win32 HID 直接与键盘通信，无需厂商驱动或后台服务。
 
@@ -27,7 +27,7 @@ AULA F87 PRO 的非官方开源控制中心，使用 Rust + egui 编写。单文
 
 ## 下载与使用
 
-前往 [Releases](https://github.com/sooforeve/f87-studio/releases/latest) 下载 `F87-Studio-*-windows-x64.exe`，双击即可运行。
+前往本仓库的 Releases 页面（[GitHub](https://github.com/sooforeve/f87-studio/releases/latest) ｜ [Gitee](https://gitee.com/soforeve/f87-studio/releases)）下载 `F87-Studio-*-windows-x64.exe`，双击即可运行。
 
 - 支持 Windows 10 / 11 x64；程序未签名，首次运行可能出现 SmartScreen 提示。
 - 使用前请退出官方驱动客户端，避免双方争抢键盘。
@@ -39,7 +39,10 @@ AULA F87 PRO 的非官方开源控制中心，使用 Rust + egui 编写。单文
 需要 Rust stable（MSVC 工具链）以及 Visual Studio Build Tools（含 Windows SDK）。
 
 ```powershell
+# GitHub
 git clone https://github.com/sooforeve/f87-studio.git
+# 或 Gitee 镜像
+git clone https://gitee.com/soforeve/f87-studio.git
 cd f87-studio
 cargo build --release
 .\target\release\f87-studio.exe
