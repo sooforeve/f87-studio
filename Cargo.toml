@@ -1,0 +1,37 @@
+[package]
+name = "f87-studio"
+version = "1.0.0"
+edition = "2021"
+description = "AULA F87 PRO native Rust control center"
+license = "MIT"
+build = "build.rs"
+
+[build-dependencies]
+winresource = "0.1"
+
+[dependencies]
+eframe = { version = "0.38.1", default-features = false, features = ["glow", "default_fonts"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+rustfft = "6.4"
+windows-sys = { version = "0.61", features = [
+  "Win32_Foundation", "Win32_Storage_FileSystem", "Win32_Devices_HumanInterfaceDevice",
+  "Win32_Devices_DeviceAndDriverInstallation", "Win32_System_IO", "Win32_Security",
+  "Win32_System_Threading", "Win32_UI_Shell", "Win32_UI_WindowsAndMessaging",
+  "Win32_Graphics_Gdi", "Win32_System_LibraryLoader", "Win32_System_SystemInformation",
+  "Win32_UI_Input_KeyboardAndMouse", "Win32_System_Registry"
+] }
+windows = { version = "0.62", features = [
+  "Win32_Media_Audio", "Win32_Media_KernelStreaming", "Win32_System_Com",
+  "Win32_System_Com_StructuredStorage", "Win32_System_Variant",
+  "Win32_Foundation", "Win32_System_Threading"
+] }
+rfd = "0.15"
+raw-window-handle = "0.6"
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 1
+panic = "abort"
+strip = true
